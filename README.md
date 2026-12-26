@@ -7,6 +7,8 @@ It runs on macOS 14 or later. A Windows version would be [a welcome contribution
 
 **[Download BabyTyper for Mac](https://github.com/ragrahari/babyTyper/releases/latest)** and follow the install steps on that page.
 
+Or [try a small version in your browser](https://ragrahari.github.io/babyTyper/) first. It is only for fun: a web page cannot block Mac shortcuts or swipes.
+
 **To exit: hold Control + Shift + E for 1 second.**
 
 If the keyboard doesn't work, hold the mouse button in the top right corner for 3 seconds (or keep

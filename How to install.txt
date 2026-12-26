@@ -1,0 +1,38 @@
+BabyTyper: a full-screen typing game for toddlers
+==================================================
+
+INSTALL
+1. Drag BabyTyper onto the Applications folder in this window.
+2. Open BabyTyper from Applications. macOS will say it can't check the app,
+   because it isn't registered with Apple. Close that message.
+   Don't choose Move to Trash.
+3. Open System Settings > Privacy & Security, scroll down to Security, and
+   click Open Anyway next to BabyTyper. Confirm with your password.
+   (The button disappears about an hour after step 2. If it's gone, open
+   BabyTyper again.)
+
+ALLOW IT TO BLOCK SHORTCUTS
+4. In BabyTyper, click "Allow keyboard access..." and switch BabyTyper on.
+   The game uses this to catch keys and swipes while your child plays.
+   It works offline and never saves what is typed.
+
+FIRST GAME
+5. Leave Test mode ticked, so the game closes by itself after 60 seconds.
+   Click Start playing and try to escape using shortcuts and swipes.
+
+   TO EXIT: hold Control + Shift + E for 1 second, then let go.
+
+   If the keyboard doesn't work: hold the mouse button in the top right
+   corner for 3 seconds, then click the Exit button that appears beside it.
+
+6. Once that works, untick Test mode before your child plays.
+
+GOOD TO KNOW
+- For a friendlier voice, download a free Premium one from Apple:
+  System Settings > Accessibility > Read & Speak (or Spoken Content) >
+  System voice > Manage Voices. BabyTyper then uses it.
+- Set volume and brightness first. Those keys are blocked during play.
+- The power and Touch ID buttons still work, so stay nearby.
+- If the game crashes, it locks your Mac. Sign in as usual.
+- Needs macOS 14 or later.
+- To remove it, drag BabyTyper from Applications to the Trash.

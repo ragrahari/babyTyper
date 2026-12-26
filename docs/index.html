@@ -61,7 +61,8 @@
   #stage:focus { outline: 3px solid #ffffff59; outline-offset: 4px; }
   #stage:fullscreen { border-radius: 0; margin: 0; aspect-ratio: auto; }
   #stage:not(:focus):not(:focus-within)::after { content: "Click here to keep typing"; position: absolute; inset: auto 0 45%; text-align: center; font: 700 1.2rem var(--round); pointer-events: none; }
-  #field { position: absolute; inset: 0; overflow: hidden; }
+  #field { position: absolute; inset: 0; overflow: hidden;
+           cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ctext y='32' font-size='30'%3E🖐️%3C/text%3E%3C/svg%3E") 18 20, pointer; }
   .card { position: absolute; text-align: center; font-family: var(--round); pointer-events: none; animation: card 5.2s both; }
   .card .top { display: flex; justify-content: center; align-items: center; gap: 6cqmin; line-height: 1.1; }
   .card .letter { font-size: 23cqmin; font-weight: 800; }
@@ -139,7 +140,7 @@
       <button id="exit" type="button" hidden>Exit</button>
     </div>
     <div id="panel" hidden>
-      <p><strong>Press any key, or tap the screen.</strong> This is only a taste: in a browser, Cmd+Tab, other shortcuts and swipes still work. It takes the Mac app to block them.</p>
+      <p><strong>Press any key, move the mouse, and click the bubbles. On a phone, tap.</strong> This is only a taste: in a browser, Cmd+Tab, other shortcuts and swipes still work. It takes the Mac app to block them.</p>
       <label><input type="checkbox" id="sound" checked> Voice</label>
       <button class="button quiet" id="full" type="button">Full screen</button>
       <button class="button quiet" id="stop" type="button">Stop</button>
@@ -149,19 +150,23 @@
   <section>
     <div class="wrap">
       <h2>Every key does something nice</h2>
-      <p>Each letter, number or picture appears somewhere new, says its name and slowly fades. Moving the mouse leaves a soft trail, and clicking pops bubbles.</p>
+      <p>Each letter, number or picture appears somewhere new, says its name and slowly fades.</p>
       <ul class="cards">
         <li style="color: var(--apricot)"><span class="big">G <span>🦒</span></span><q>G is for giraffe!</q></li>
         <li style="color: var(--teal)"><span class="big">4</span><span class="stars" aria-hidden="true">⭐️⭐️⭐️⭐️</span><q>Four stars!</q></li>
         <li style="color: var(--sage)"><span class="big">🦖</span><q>Hello, dinosaur!</q></li>
       </ul>
-      <p style="margin-top: 2.75rem">The colors are dim and the movement is slow, so it's easy on small eyes. Mashing the keyboard doesn't make it louder or faster. You can add quiet background music, or turn all the sound off.</p>
+      <h3 style="margin-top: 3rem">The mouse plays too</h3>
+      <p>A little hand follows the mouse and leaves a trail of soft dots. Bubbles float up the screen, and a click pops them.</p>
+      <h3 style="margin-top: 2rem">It stays calm</h3>
+      <p>The colors are dim and the movement is slow, so it's easy on small eyes. Mashing the keyboard doesn't make it louder or faster. You can add quiet background music, or turn all the sound off.</p>
     </div>
   </section>
 
   <section style="padding-top: 0">
     <div class="wrap">
       <h2>Two ways out, both for grown-ups</h2>
+      <p>Use whichever you prefer.</p>
       <div class="two">
         <div>
           <h3>With the keyboard</h3>
@@ -169,9 +174,9 @@
           <p>Hold all three for 1 second, then let go. Cmd+Tab, Spotlight, Esc and Cmd+Q just show another picture.</p>
         </div>
         <div>
-          <h3>With only the mouse</h3>
+          <h3>With the mouse</h3>
           <div class="corner" aria-hidden="true">hold mouse button here to exit <i></i></div>
-          <p>Hold the button in the top right corner for 3 seconds, then click <strong>Exit</strong>. It's there in case the keyboard stops working.</p>
+          <p>Hold the button in the top right corner for 3 seconds, then click the <strong>Exit</strong> button that appears.</p>
         </div>
       </div>
     </div>

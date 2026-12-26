@@ -9,10 +9,21 @@ It runs on macOS 14 or later. A Windows version would be [a welcome contribution
 
 Or [try a small version in your browser](https://ragrahari.github.io/babyTyper/) first. It is only for fun: a web page cannot block Mac shortcuts or swipes.
 
-**To exit: hold Control + Shift + E for 1 second.**
+## What your child can do
 
-If the keyboard doesn't work, hold the mouse button in the top right corner for 3 seconds (or keep
-clicking there), then click the **Exit** button that appears beside it.
+- **Press any key:** a letter, number or picture appears somewhere new, says its name and slowly fades.
+- **Move the mouse:** a little hand follows it and leaves a trail of soft dots.
+- **Click:** pop the bubbles that float up the screen.
+
+## How to exit
+
+Use whichever you prefer:
+
+- **Keyboard:** hold **Control + Shift + E** for 1 second, then let go.
+- **Mouse:** hold the button in the top right corner for 3 seconds (or keep clicking there), then click
+  the **Exit** button that appears beside it.
+
+## Before you start
 
 The start screen is for the grown-up. Pick the voice and music, and try the game in Test mode first:
 

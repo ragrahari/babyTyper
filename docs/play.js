@@ -189,6 +189,13 @@
     if (e.target.classList.contains('bubble')) e.target.remove();
     else if (e.pointerType !== 'mouse') show(pick(Object.keys(letters))); // no keyboard on a phone, so taps bring letters
   });
+  let lastDot = [0, 0];
+  field.addEventListener('pointermove', (e) => {
+    const box = field.getBoundingClientRect(), x = e.clientX - box.left, y = e.clientY - box.top;
+    if (Math.hypot(x - lastDot[0], y - lastDot[1]) < 40) return;
+    lastDot = [x, y];
+    dots(x, y, 1);
+  });
   stage.addEventListener('pointerdown', (e) => {
     if (e.target.closest('button')) return;
     e.preventDefault();

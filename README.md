@@ -3,11 +3,11 @@
 A full-screen typing game for toddlers that blocks the keys, clicks and swipes that would leave the game.
 It runs on macOS 14 or later. A Windows version would be [a welcome contribution](#contributing).
 
-![Letters, numbers and animals appear around a dusky blue screen and slowly fade. Then the mouse button is held in the top right corner until an Exit button appears.](docs/demo.gif)
-
 **[Download BabyTyper for Mac](https://github.com/ragrahari/babyTyper/releases/latest)** and follow the install steps on that page.
 
 Or [try a small version in your browser](https://ragrahari.github.io/babyTyper/) first. It is only for fun: a web page cannot block Mac shortcuts or swipes.
+
+![Letters, numbers and animals appear around a dusky blue screen and slowly fade. Then the mouse button is held in the top right corner until an Exit button appears.](docs/demo.gif)
 
 ## What your child can do
 

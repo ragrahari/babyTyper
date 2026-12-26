@@ -95,7 +95,16 @@ macOS version could remove. If it is missing, the display is put to sleep instea
 Bug reports and pull requests are welcome. The most useful report is a key, shortcut or swipe that got
 out of the game: say which one, your macOS version, and your keyboard, mouse or trackpad.
 
-Before you send a change, run `./build.sh` and the self-test above, then play a real game in Test mode.
+To send a change:
+
+1. Fork this repo on GitHub, then clone your fork.
+2. Make a branch: `git checkout -b my-change`
+3. Make your change, then run `./build.sh` and [the self-test](#check-it).
+4. [Allow the new build](#rebuild-after-changing-the-code), then play a real game in Test mode and try both exits.
+5. Push the branch to your fork and open a pull request. Say what changed and what you tested.
+
+For anything big, please open an issue first so we can agree on the approach.
+
 Please keep these promises:
 
 - A grown-up can always get out.

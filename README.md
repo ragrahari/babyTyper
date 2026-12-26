@@ -3,12 +3,18 @@
 A full-screen typing game for toddlers that blocks the keys, clicks and swipes that would leave the game.
 It runs on macOS 14 or later. A Windows version would be [a welcome contribution](#contributing).
 
+![Letters, numbers and animals appear around a dusky blue screen and slowly fade. Then the mouse button is held in the top right corner until an Exit button appears.](docs/demo.gif)
+
 **[Download BabyTyper for Mac](https://github.com/ragrahari/babyTyper/releases/latest)** and follow the install steps on that page.
 
 **To exit: hold Control + Shift + E for 1 second.**
 
 If the keyboard doesn't work, hold the mouse button in the top right corner for 3 seconds (or keep
 clicking there), then click the **Exit** button that appears beside it.
+
+The start screen is for the grown-up. Pick the voice and music, and try the game in Test mode first:
+
+<img src="docs/start.png" width="440" alt="Start screen with the exit instructions, sound, voice and music choices, Test mode, and a Start playing button">
 
 ## Build and play
 

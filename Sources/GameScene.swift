@@ -249,25 +249,35 @@ final class GameScene: SKScene {
         node.alpha = 0
         let appear = SKAction.group([.fadeIn(withDuration: 0.35), .scale(to: 1, duration: 0.5)])
         appear.timingMode = .easeOut
-        node.run(.sequence([appear, .wait(forDuration: 2.2), .fadeOut(withDuration: 2.5), .removeFromParent()]))
+        node.run(.sequence([appear, .wait(forDuration: 2.2), .run { [weak node] in node?.name = Self.fading }, .fadeOut(withDuration: 2.5), .removeFromParent()]))
         cardLayer.addChild(node)
         burst(at: node.position, count: 5)
         speaker?.say(card.speech)
     }
 
-    /// A random place where the whole card fits, away from the cards still showing.
+    static let fading = "fading"
+
+    /// A random place where the whole card fits, clear of the other cards if there is room.
+    /// If there isn't, it covers the ones that have faded the most.
     /// `frame` is the card's size around its own center.
     private func freeSpot(for frame: CGRect) -> CGPoint {
         let margin = size.height * 0.05
         let xs = (margin - frame.minX)...max(margin - frame.minX, size.width - margin - frame.maxX)
         let top = cornerFrame.minY // keeps the exit message readable
         let ys = (margin - frame.minY)...max(margin - frame.minY, top - frame.maxY)
-        let others = cardLayer.children.map(\.position)
-        let spots = (0..<12).map { _ in CGPoint(x: .random(in: xs), y: .random(in: ys)) }
-        func room(_ spot: CGPoint) -> CGFloat {
-            others.map { hypot($0.x - spot.x, $0.y - spot.y) }.min() ?? 0
+        let gap = size.height * 0.02
+        let others = cardLayer.children.map {
+            (frame: $0.calculateAccumulatedFrame().insetBy(dx: -gap, dy: -gap), visible: $0.name == Self.fading ? $0.alpha : 1)
         }
-        return spots.max { room($0) < room($1) }!
+        func covered(_ spot: CGPoint) -> CGFloat {
+            let card = frame.offsetBy(dx: spot.x, dy: spot.y)
+            return others.reduce(0) { sum, other in
+                let shared = card.intersection(other.frame)
+                return shared.isNull ? sum : sum + shared.width * shared.height * other.visible
+            }
+        }
+        let spots = (0..<60).map { _ in CGPoint(x: .random(in: xs), y: .random(in: ys)) }
+        return spots.map { (spot: $0, covered: covered($0)) }.min { $0.covered < $1.covered }!.spot
     }
 
     private func label(_ text: String, size: CGFloat, color: NSColor) -> SKLabelNode {

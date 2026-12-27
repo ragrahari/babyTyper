@@ -205,7 +205,7 @@ enum SelfTest {
         game.scene.update(4.7)
         check("game: then clicking Exit exits once", game.exits == 1)
 
-        var spots = [CGPoint](), allFit = true, allStay = true, messageClear = true
+        var spots = [CGPoint](), allFit = true, allStay = true, messageClear = true, apart = true
         for _ in 0..<40 {
             let round = TestGame(size: size)
             for count in 1...5 {
@@ -217,9 +217,22 @@ enum SelfTest {
                 allFit = allFit && CGRect(origin: .zero, size: size).contains(cards.last!.calculateAccumulatedFrame())
             }
         }
+        // One clear card among nearly faded ones: the next card must use their space, not the clear one's.
+        for _ in 0..<40 {
+            let round = TestGame(size: size)
+            for _ in 1...6 { round.scene.show(Content.letterCard("G")!) }
+            for card in round.scene.cards.dropLast() {
+                card.name = GameScene.fading
+                card.alpha = 0.05
+            }
+            let clear = round.scene.cards.last!.calculateAccumulatedFrame()
+            round.scene.show(Content.letterCard("G")!)
+            apart = apart && !round.scene.cards.last!.calculateAccumulatedFrame().intersects(clear)
+        }
         check("game: a new card leaves the others alone", allStay)
         check("game: every card fits on the screen", allFit)
         check("game: cards never cover the exit message", messageClear)
+        check("game: a new card covers faded ones before clear ones", apart)
         let xs = spots.map(\.x), ys = spots.map(\.y)
         check("game: the same key lands all over the screen", xs.max()! - xs.min()! > size.width * 0.5 && ys.max()! - ys.min()! > size.height * 0.45)
     }

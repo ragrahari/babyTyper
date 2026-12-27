@@ -20,10 +20,10 @@ FIRST GAME
 5. Leave Test mode ticked, so the game closes by itself after 60 seconds.
    Click Start playing and try to escape using shortcuts and swipes.
 
-   TO EXIT: hold Control + Shift + E for 1 second, then let go.
-
-   If the keyboard doesn't work: hold the mouse button in the top right
-   corner for 3 seconds, then click the Exit button that appears beside it.
+   TO EXIT, use whichever you prefer:
+   - Keyboard: hold Control + Shift + E for 1 second, then let go.
+   - Mouse: hold the button in the top right corner for 3 seconds, then
+     click the Exit button that appears beside it.
 
 6. Once that works, untick Test mode before your child plays.
 

@@ -1,4 +1,4 @@
-/// The way out when the keyboard doesn't work: click, or hold the mouse button, in the top right
+/// The way out with the mouse: click, or hold the mouse button, in the top right
 /// corner for a few seconds. An Exit button then appears next to it for a short while.
 /// Pure logic (time and positions are passed in) so it can be tested without a mouse.
 struct CornerExit {

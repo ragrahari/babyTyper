@@ -67,15 +67,15 @@ final class Launcher: NSObject, NSApplicationDelegate, NSWindowDelegate {
 
         let title = NSTextField(labelWithString: "🐻 BabyTyper")
         title.font = .systemFont(ofSize: 26, weight: .bold)
-        let exit = NSTextField(wrappingLabelWithString: "To exit the game, \(HoldCombo.instructions).")
+        let exit = NSTextField(wrappingLabelWithString: "Two ways to exit the game. Use whichever you prefer:")
         exit.font = .systemFont(ofSize: 14, weight: .semibold)
-        for label in [exit, status] { label.preferredMaxLayoutWidth = 392 }
-        let mouseExit = NSTextField(wrappingLabelWithString: "Keyboard not working? Hold the mouse button in the top right corner for 3 seconds, then click the Exit button that appears beside it.")
-        mouseExit.preferredMaxLayoutWidth = 392
+        let keyboardExit = NSTextField(wrappingLabelWithString: "Keyboard: \(HoldCombo.instructions), then let go.")
+        let mouseExit = NSTextField(wrappingLabelWithString: "Mouse: hold the button in the top right corner for 3 seconds, then click the Exit button that appears beside it.")
+        for label in [exit, keyboardExit, mouseExit, status] { label.preferredMaxLayoutWidth = 392 }
         startButton.keyEquivalent = "\r"
         startButton.controlSize = .large
 
-        let stack = NSStackView(views: [title, exit, mouseExit, soundBox, voiceRow, musicRow, testBox, lockBox, status, permissionButton, startButton])
+        let stack = NSStackView(views: [title, exit, keyboardExit, mouseExit, soundBox, voiceRow, musicRow, testBox, lockBox, status, permissionButton, startButton])
         stack.orientation = .vertical
         stack.alignment = .leading
         stack.spacing = 12
